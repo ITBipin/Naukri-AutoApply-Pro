@@ -1,0 +1,13 @@
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\bin\Debug\net10.0\NaukriAutoApplyPro.Domain.deps.json
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\bin\Debug\net10.0\NaukriAutoApplyPro.Domain.dll
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\bin\Debug\net10.0\NaukriAutoApplyPro.Domain.pdb
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\NaukriAutoApplyPro.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\NaukriAutoApplyPro.Domain.AssemblyInfoInputs.cache
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\NaukriAutoApplyPro.Domain.AssemblyInfo.cs
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\NaukriAutoApplyPro.Domain.csproj.CoreCompileInputs.cache
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\NaukriAutoApplyPro.Domain.dll
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\refint\NaukriAutoApplyPro.Domain.dll
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\NaukriAutoApplyPro.Domain.pdb
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\ref\NaukriAutoApplyPro.Domain.dll
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\NaukriAu.0C0B6799.Up2Date
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.Domain\obj\Debug\net10.0\NaukriAutoApplyPro.Domain.csproj.AssemblyReference.cache

@@ -1,0 +1,15 @@
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\bin\Release\net10.0\NaukriAutoApplyPro.JobMatching.deps.json
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\bin\Release\net10.0\NaukriAutoApplyPro.JobMatching.dll
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\bin\Release\net10.0\NaukriAutoApplyPro.JobMatching.pdb
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\bin\Release\net10.0\NaukriAutoApplyPro.Domain.dll
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\bin\Release\net10.0\NaukriAutoApplyPro.Domain.pdb
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\NaukriAutoApplyPro.JobMatching.csproj.AssemblyReference.cache
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\NaukriAutoApplyPro.JobMatching.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\NaukriAutoApplyPro.JobMatching.AssemblyInfoInputs.cache
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\NaukriAutoApplyPro.JobMatching.AssemblyInfo.cs
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\NaukriAutoApplyPro.JobMatching.csproj.CoreCompileInputs.cache
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\NaukriAu.C950A1C0.Up2Date
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\NaukriAutoApplyPro.JobMatching.dll
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\refint\NaukriAutoApplyPro.JobMatching.dll
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\NaukriAutoApplyPro.JobMatching.pdb
+D:\Project\Naukri AutoApply Pro\src\NaukriAutoApplyPro.JobMatching\obj\Release\net10.0\ref\NaukriAutoApplyPro.JobMatching.dll
