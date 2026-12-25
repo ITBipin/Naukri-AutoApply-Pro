@@ -1,0 +1,175 @@
+<Window x:Class="NaukriAutoApplyPro.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Naukri AutoApply Pro" Height="800" Width="1280"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource PrimaryBackgroundBrush}">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <!-- Sidebar -->
+            <ColumnDefinition Width="240" />
+            <!-- Main Content Area -->
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- SIDEBAR -->
+        <Border Grid.Column="0" Background="{StaticResource SidebarBackgroundBrush}" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="0,0,1,0">
+            <DockPanel LastChildFill="True">
+                <!-- App Title -->
+                <StackPanel DockPanel.Dock="Top" Margin="20,24,20,20">
+                    <TextBlock Text="Naukri AutoApply" FontSize="20" FontWeight="Bold" Foreground="{StaticResource TextPrimaryBrush}" />
+                    <TextBlock Text="Pro Edition (v1.0)" FontSize="12" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,4,0,0" />
+                </StackPanel>
+
+                <!-- Status indicator at bottom -->
+                <Border DockPanel.Dock="Bottom" Background="#12141F" Padding="14,12" Margin="10">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Ellipse Width="8" Height="8" Fill="{StaticResource AccentBrush}" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                            <TextBlock Text="{Binding BrowserStatusText}" FontSize="11" Foreground="{StaticResource TextSecondaryBrush}" />
+                        </StackPanel>
+                        <TextBlock Text="{Binding StatusMessage}" FontSize="10" Foreground="{StaticResource TextSecondaryBrush}" TextWrapping="Wrap" Margin="0,4,0,0" />
+                    </StackPanel>
+                </Border>
+
+                <!-- Navigation items -->
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Margin="0,10">
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Dashboard" Command="{Binding NavigateCommand}" CommandParameter="Dashboard" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Job Search" Command="{Binding NavigateCommand}" CommandParameter="JobSearch" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Matching Jobs" Command="{Binding NavigateCommand}" CommandParameter="MatchingJobs" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Applied Jobs" Command="{Binding NavigateCommand}" CommandParameter="AppliedJobs" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Resume Management" Command="{Binding NavigateCommand}" CommandParameter="ResumeManagement" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Job Preferences" Command="{Binding NavigateCommand}" CommandParameter="JobPreferences" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Automation Settings" Command="{Binding NavigateCommand}" CommandParameter="AutomationSettings" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Scheduler" Command="{Binding NavigateCommand}" CommandParameter="Scheduler" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Logs" Command="{Binding NavigateCommand}" CommandParameter="Logs" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Reports" Command="{Binding NavigateCommand}" CommandParameter="Reports" />
+                        <Button Style="{StaticResource NavButtonStyle}" Content="Settings" Command="{Binding NavigateCommand}" CommandParameter="Settings" />
+                    </StackPanel>
+                </ScrollViewer>
+            </DockPanel>
+        </Border>
+
+        <!-- MAIN CONTENT AREA -->
+        <Grid Grid.Column="1" Margin="24">
+            <Grid.RowDefinitions>
+                <!-- Top Header Bar -->
+                <RowDefinition Height="Auto" />
+                <!-- Dynamic Content Views -->
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <!-- Header Action Bar -->
+            <Border Grid.Row="0" Margin="0,0,0,20">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Text="{Binding CurrentView}" FontSize="24" FontWeight="Bold" Foreground="{StaticResource TextPrimaryBrush}" />
+                        <TextBlock Text="Automated Naukri Job Discovery &amp; Intelligent Application Manager" FontSize="13" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,4,0,0" />
+                    </StackPanel>
+
+                    <!-- Global Action Buttons -->
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                        <Button Content="Search Jobs Now" Command="{Binding SearchJobsNowCommand}" Margin="0,0,10,0" Background="#232738" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" />
+                        <Button Content="Launch Browser" Command="{Binding LaunchBrowserCommand}" Margin="0,0,10,0" Background="#232738" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" />
+                        <Button Content="Start Automation" Command="{Binding StartAutomationCommand}" Background="{StaticResource SuccessBrush}" Margin="0,0,10,0" />
+                        <Button Content="Stop" Command="{Binding StopAutomationCommand}" Background="{StaticResource WarningBrush}" Margin="0,0,10,0" />
+                        <Button Content="Refresh" Command="{Binding RefreshDashboardCommand}" Background="#2B3045" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- VIEWS CONTAINER -->
+            <!-- 1. DASHBOARD VIEW -->
+            <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                <StackPanel>
+                    <!-- KPI Cards Grid -->
+                    <UniformGrid Columns="4" Margin="0,0,0,24">
+                        <!-- Card 1 -->
+                        <Border Background="{StaticResource CardBackgroundBrush}" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,12,0">
+                            <StackPanel>
+                                <TextBlock Text="TOTAL JOBS FOUND" FontSize="11" FontWeight="Bold" Foreground="{StaticResource TextSecondaryBrush}" />
+                                <TextBlock Text="{Binding TotalJobsFound}" FontSize="28" FontWeight="Bold" Foreground="{StaticResource TextPrimaryBrush}" Margin="0,8,0,0" />
+                            </StackPanel>
+                        </Border>
+                        <!-- Card 2 -->
+                        <Border Background="{StaticResource CardBackgroundBrush}" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,12,0">
+                            <StackPanel>
+                                <TextBlock Text="MATCHING JOBS" FontSize="11" FontWeight="Bold" Foreground="{StaticResource TextSecondaryBrush}" />
+                                <TextBlock Text="{Binding MatchingJobsCount}" FontSize="28" FontWeight="Bold" Foreground="{StaticResource AccentBrush}" Margin="0,8,0,0" />
+                            </StackPanel>
+                        </Border>
+                        <!-- Card 3 -->
+                        <Border Background="{StaticResource CardBackgroundBrush}" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" CornerRadius="8" Padding="18" Margin="0,0,12,0">
+                            <StackPanel>
+                                <TextBlock Text="APPLICATIONS SUBMITTED" FontSize="11" FontWeight="Bold" Foreground="{StaticResource TextSecondaryBrush}" />
+                                <TextBlock Text="{Binding JobsAppliedCount}" FontSize="28" FontWeight="Bold" Foreground="{StaticResource SuccessBrush}" Margin="0,8,0,0" />
+                            </StackPanel>
+                        </Border>
+                        <!-- Card 4 -->
+                        <Border Background="{StaticResource CardBackgroundBrush}" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" CornerRadius="8" Padding="18">
+                            <StackPanel>
+                                <TextBlock Text="AVG MATCHING SCORE" FontSize="11" FontWeight="Bold" Foreground="{StaticResource TextSecondaryBrush}" />
+                                <TextBlock Text="{Binding AverageMatchingScore, StringFormat='{}{0}%'}" FontSize="28" FontWeight="Bold" Foreground="#F59E0B" Margin="0,8,0,0" />
+                            </StackPanel>
+                        </Border>
+                    </UniformGrid>
+
+                    <!-- Second row KPI cards -->
+                    <UniformGrid Columns="3" Margin="0,0,0,24">
+                        <Border Background="{StaticResource CardBackgroundBrush}" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" CornerRadius="8" Padding="16" Margin="0,0,12,0">
+                            <StackPanel>
+                                <TextBlock Text="PENDING APPROVAL" FontSize="11" FontWeight="Bold" Foreground="{StaticResource TextSecondaryBrush}" />
+                                <TextBlock Text="{Binding PendingApplicationsCount}" FontSize="22" FontWeight="Bold" Foreground="#38BDF8" Margin="0,4,0,0" />
+                            </StackPanel>
+                        </Border>
+                        <Border Background="{StaticResource CardBackgroundBrush}" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" CornerRadius="8" Padding="16" Margin="0,0,12,0">
+                            <StackPanel>
+                                <TextBlock Text="DUPLICATE JOBS SKIPPED" FontSize="11" FontWeight="Bold" Foreground="{StaticResource TextSecondaryBrush}" />
+                                <TextBlock Text="{Binding DuplicateJobsSkipped}" FontSize="22" FontWeight="Bold" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,4,0,0" />
+                            </StackPanel>
+                        </Border>
+                        <Border Background="{StaticResource CardBackgroundBrush}" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" CornerRadius="8" Padding="16">
+                            <StackPanel>
+                                <TextBlock Text="FAILED APPLICATIONS" FontSize="11" FontWeight="Bold" Foreground="{StaticResource TextSecondaryBrush}" />
+                                <TextBlock Text="{Binding FailedApplicationsCount}" FontSize="22" FontWeight="Bold" Foreground="{StaticResource WarningBrush}" Margin="0,4,0,0" />
+                            </StackPanel>
+                        </Border>
+                    </UniformGrid>
+
+                    <!-- Recent Eligible Jobs / Applications DataGrid -->
+                    <Border Background="{StaticResource CardBackgroundBrush}" BorderBrush="{StaticResource CardBorderBrush}" BorderThickness="1" CornerRadius="8" Padding="18">
+                        <StackPanel>
+                            <Grid Margin="0,0,0,12">
+                                <TextBlock Text="Recent Discovered Jobs &amp; Matches" FontSize="16" FontWeight="SemiBold" Foreground="{StaticResource TextPrimaryBrush}" />
+                                <Button HorizontalAlignment="Right" Content="Approve Selected" Command="{Binding ApproveAndApplyCommand}" />
+                            </Grid>
+
+                            <DataGrid ItemsSource="{Binding JobsList}" AutoGenerateColumns="False" CanUserAddRows="False"
+                                      SelectedItem="{Binding SelectedJob}" Background="Transparent" Foreground="{StaticResource TextPrimaryBrush}"
+                                      BorderBrush="{StaticResource CardBorderBrush}" RowBackground="#1B1E2E" AlternatingRowBackground="#202436"
+                                      HeadersVisibility="Column" MaxHeight="380">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Job Title" Binding="{Binding JobTitle}" Width="2*" />
+                                    <DataGridTextColumn Header="Company" Binding="{Binding CompanyName}" Width="*" />
+                                    <DataGridTextColumn Header="Location" Binding="{Binding Location}" Width="*" />
+                                    <DataGridTextColumn Header="Experience" Binding="{Binding ExperienceRange}" Width="100" />
+                                    <DataGridTextColumn Header="Match %" Binding="{Binding MatchingScore, StringFormat='{}{0}%'}" Width="80" />
+                                    <DataGridTextColumn Header="Status" Binding="{Binding ApplicationStatus}" Width="110" />
+                                </DataGrid.Columns>
+                            </DataGrid>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</Window>

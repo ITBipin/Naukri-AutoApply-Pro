@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NaukriAutoApplyPro.Application/NaukriAutoApplyPro.Application.csproj" />
+    <Project Path="src/NaukriAutoApplyPro.BrowserAutomation/NaukriAutoApplyPro.BrowserAutomation.csproj" />
+    <Project Path="src/NaukriAutoApplyPro.Data/NaukriAutoApplyPro.Data.csproj" />
+    <Project Path="src/NaukriAutoApplyPro.Desktop/NaukriAutoApplyPro.Desktop.csproj" />
+    <Project Path="src/NaukriAutoApplyPro.Domain/NaukriAutoApplyPro.Domain.csproj" />
+    <Project Path="src/NaukriAutoApplyPro.Infrastructure/NaukriAutoApplyPro.Infrastructure.csproj" />
+    <Project Path="src/NaukriAutoApplyPro.JobMatching/NaukriAutoApplyPro.JobMatching.csproj" />
+    <Project Path="src/NaukriAutoApplyPro.Scheduler/NaukriAutoApplyPro.Scheduler.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NaukriAutoApplyPro.EndToEndTests/NaukriAutoApplyPro.EndToEndTests.csproj" />
+    <Project Path="tests/NaukriAutoApplyPro.IntegrationTests/NaukriAutoApplyPro.IntegrationTests.csproj" />
+    <Project Path="tests/NaukriAutoApplyPro.UnitTests/NaukriAutoApplyPro.UnitTests.csproj" />
+  </Folder>
+</Solution>
